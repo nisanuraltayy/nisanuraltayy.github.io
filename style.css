@@ -609,3 +609,36 @@ footer {
         font-size: 2rem;
     }
 }
+/* === LANGUAGE SWITCH & NOTES === */
+.nav-links a.lang-switch {
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-heading);
+}
+
+.nav-links a.lang-switch:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.project-note {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+footer a {
+    color: var(--text-muted);
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+@media (max-width: 768px) {
+    .nav-links a.lang-switch {
+        display: inline-flex;
+    }
+}
